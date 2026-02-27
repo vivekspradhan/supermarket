@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Supermarket for Scientists™ | One-Stop Shop</title>
+
+<style>
+:root {
+    --primary: #005bbb;
+    --secondary: #00a3e0;
+    --dark: #1a1a1a;
+    --light: #f5f7fa;
+    --white: #ffffff;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
+    url('https://images.unsplash.com/photo-1582719471384-894fbb16e074?q=80&w=2070') center/cover;
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    margin: 5px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: white;
+}
+
+.btn-secondary {
+    background: var(--secondary);
+    color: white;
+}
+
+/* SECTION */
+.section {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+
+/* CARDS */
+.grid {
+    display: grid;
+    gap: 25px;
+}
+
+.grid-3 {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.grid-6 {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.card {
+    background: var(--white);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+    text-align: center;
+}
+
+.card img {
+    width: 80px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+/* CATEGORY */
+.category {
+    background: var(--light);
+    padding: 20px;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* BENEFITS */
+.benefits {
+    background: var(--light);
+}
+
+.benefits ul {
+    max-width: 600px;
+    margin: auto;
+    padding: 0;
+    list-style: none;
+}
+
+.benefits li {
+    padding: 10px 0;
+    font-size: 18px;
+}
+
+/* FOOTER */
+.footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    .hero h1 {
+        font-size: 30px;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Supermarket for Scientists™</h1>
+    <p>Your one-stop shop for every lab need</p>
+
+    <a href="#" class="btn btn-primary">Create Account</a>
+    <a href="#" class="btn btn-secondary">Explore Products</a>
+</section>
+
+<!-- STEPS -->
+<section class="section">
+
+<h2 class="section-title">Get Started in 3 Simple Steps</h2>
+
+<div class="grid grid-3">
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/747/747376.png">
+<h3>Create Your Profile</h3>
+<p>Register for faster checkout, order tracking, and personalized recommendations.</p>
+<a href="#" class="btn btn-primary">Create Account</a>
+</div>
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/942/942748.png">
+<h3>Register Organisation</h3>
+<p>Unlock contract pricing, quotes, and procurement workflows.</p>
+<a href="#" class="btn btn-primary">Register Organisation</a>
+</div>
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/1170/1170678.png">
+<h3>Shop & Collaborate</h3>
+<p>Create wishlists, share carts, and streamline lab purchasing.</p>
+<a href="#" class="btn btn-primary">Start Shopping</a>
+</div>
+
+</div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="section">
+
+<h2 class="section-title">Explore Product Categories</h2>
+
+<div class="grid grid-6">
+
+<div class="category">Analytical Chemistry</div>
+<div class="category">Cell Culture</div>
+<div class="category">Molecular Biology</div>
+<div class="category">Protein Biology</div>
+<div class="category">Labware</div>
+<div class="category">Water Purification</div>
+
+</div>
+
+</section>
+
+<!-- BENEFITS -->
+<section class="section benefits">
+
+<h2 class="section-title">Why Choose Sigma-Aldrich</h2>
+
+<ul>
+<li>✔ Millions of trusted products</li>
+<li>✔ Fast global delivery</li>
+<li>✔ Procurement system integration</li>
+<li>✔ Scientific and technical support</li>
+</ul>
+
+</section>
+
+<!-- SUPPORT -->
+<section class="section">
+
+<h2 class="section-title">Help & Resources</h2>
+
+<p style="text-align:center">
+Access ordering tutorials, account setup guides, and customer support.
+</p>
+
+<div style="text-align:center">
+<a href="#" class="btn btn-primary">Visit Help Center</a>
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+© 2026 Sigma-Aldrich. All rights reserved.
+</footer>
+
+</body>
+</html>
